@@ -1,0 +1,15 @@
+{
+  "databases": [
+    {
+      "name": "SRVGC-master",
+      "type": "sqlserver",
+      "host": "${DB_SQLSERVER_HOST}",
+      "port": "${DB_SQLSERVER_PORT}",
+      "user": "${DB_SQLSERVER_USER}",
+      "password": "${DB_SQLSERVER_PASSWORD}",
+      "database": "${DB_SQLSERVER_DATABASE}",
+      "encrypt": "${DB_SQLSERVER_ENCRYPT}",
+      "trustServerCertificate": "${DB_SQLSERVER_TRUST_SERVER_CERT}"
+    }
+  ]
+}
